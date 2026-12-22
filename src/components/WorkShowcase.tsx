@@ -31,7 +31,7 @@ const projects: Project[] = [
     title: "Portraits",
     category: "Portrait Photography",
     type: "image",
-    src: "/image/projects/portraits/img-7.jpg",
+    src: "/image/projects/portraits/img-2.jpg",
 
     layout:
       "md:col-start-5 md:col-span-8 md:row-start-1 md:row-span-7",

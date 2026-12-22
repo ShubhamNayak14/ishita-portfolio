@@ -177,8 +177,7 @@ const HomePage = ({ isLoaded = false }) => {
         <p ref={(el) => (taglineRefs.current[0] = el)}>
              Stories 
 
-            <span className="px-6">
-    Ideas
+            <span className="px-2">
   </span>
    that stay with you
       
