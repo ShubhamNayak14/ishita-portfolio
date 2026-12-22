@@ -86,23 +86,23 @@ const projects: Project[] = [
     layout:
       "md:col-start-1 md:col-span-12 md:row-start-9 md:row-span-12",
   },
-  {
-    id: 4,
-    title: "Streets",
-    category: "Street Photography",
-    type: "image",
-    images: [
-      "/image/projects/streets/img-1.jpg",
-      "/image/projects/streets/img-2.jpg",
-      "/image/projects/streets/img-3.jpg",
-      "/image/projects/streets/img-4.jpg",
-      "/image/projects/streets/img-5.jpg",
-      "/image/projects/streets/img-6.jpg",
-      "/image/projects/streets/img-7.jpg",
-    ],
-    layout:
-      "md:col-start-1 md:col-span-4 md:row-start-17 md:row-span-16 lg:row-span-14 md:self-start md:h-fit",
-  },
+  // {
+  //   id: 4,
+  //   title: "Streets",
+  //   category: "Street Photography",
+  //   type: "image",
+  //   images: [
+  //     "/image/projects/streets/img-1.jpg",
+  //     "/image/projects/streets/img-2.jpg",
+  //     "/image/projects/streets/img-3.jpg",
+  //     "/image/projects/streets/img-4.jpg",
+  //     "/image/projects/streets/img-5.jpg",
+  //     "/image/projects/streets/img-6.jpg",
+  //     "/image/projects/streets/img-7.jpg",
+  //   ],
+  //   layout:
+  //     "md:col-start-1 md:col-span-4 md:row-start-17 md:row-span-16 lg:row-span-14 md:self-start md:h-fit",
+  // },
 ];
 
 // ==========================================
