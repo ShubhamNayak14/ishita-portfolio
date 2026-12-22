@@ -1,6 +1,6 @@
 import gsap from "gsap";
 import { TTimelineAction } from "@/types";
-import { animateFaintSvg, executeTimelineActions } from "@/utils";
+// import { animateFaintSvg, executeTimelineActions } from "@/utils";
 
 class WorkSectionAnimations {
 	constructor() {
@@ -161,13 +161,13 @@ class WorkSectionAnimations {
 				},
 				onUpdate: (self) => {
 					// Displace the faintbg text
-					const yDisplacement = animateFaintSvg({
-						progress: self.progress,
-						parentElement: tabsWrapper,
-						svgViewportHeightRatio: SVG_HEIGHT_VIEWPORT_RATIO, //Did some calculation to arrive at this value
-						windowWidth: windowInnerWidth,
-					});
-					faintBgTitle.style.bottom = yDisplacement + "px";
+					// const yDisplacement = animateFaintSvg({
+					// 	progress: self.progress,
+					// 	parentElement: tabsWrapper,
+					// 	svgViewportHeightRatio: SVG_HEIGHT_VIEWPORT_RATIO, //Did some calculation to arrive at this value
+					// 	windowWidth: windowInnerWidth,
+					// });
+					// faintBgTitle.style.bottom = yDisplacement + "px";
 
 					// Reduce the radial gradient opacity
 					const gradientOpacity = 1 - self.progress;
@@ -187,10 +187,10 @@ class WorkSectionAnimations {
 		});
 
 		// EXECUTE TIMELINE ACTIONS
-		executeTimelineActions({
-			tl,
-			tlActions: timelineActions,
-		});
+		// executeTimelineActions({
+		// 	tl,
+		// 	tlActions: timelineActions,
+		// });
 
 		return tl;
 	}
@@ -239,13 +239,13 @@ class WorkSectionAnimations {
 				},
 				onUpdate: (self) => {
 					// Displace the faintbg text
-					const yDisplacement = animateFaintSvg({
-						progress: self.progress,
-						parentElement: tabsWrapper,
-						svgViewportHeightRatio: SVG_HEIGHT_VIEWPORT_RATIO, //Did some calculation to arrive at this value
-						windowWidth: windowInnerWidth,
-					});
-					faintBgTitle.style.bottom = yDisplacement + "px";
+					// const yDisplacement = animateFaintSvg({
+					// 	progress: self.progress,
+					// 	parentElement: tabsWrapper,
+					// 	svgViewportHeightRatio: SVG_HEIGHT_VIEWPORT_RATIO, //Did some calculation to arrive at this value
+					// 	windowWidth: windowInnerWidth,
+					// });
+					// faintBgTitle.style.bottom = yDisplacement + "px";
 
 					// Reduce the radial gradient opacity
 					const gradientOpacity = 1 - self.progress;
@@ -261,10 +261,10 @@ class WorkSectionAnimations {
 		const timelineActions = this.createMobileAnimationTimeline({ titles, details, titlesContainer });
 
 		// EXECUTE TIMELINE ACTIONS
-		executeTimelineActions({
-			tl,
-			tlActions: timelineActions,
-		});
+		// executeTimelineActions({
+		// 	tl,
+		// 	tlActions: timelineActions,
+		// });
 
 		return tl;
 	}

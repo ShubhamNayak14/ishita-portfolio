@@ -1,6 +1,6 @@
 import gsap from "gsap";
 import { TTimelineAction } from "@/types";
-import { animateFaintSvg, executeTimelineActions } from "@/utils";
+// import { animateFaintSvg, executeTimelineActions } from "@/utils";
 
 class SkillsSectionAnimations {
 	constructor() {
@@ -135,14 +135,14 @@ class SkillsSectionAnimations {
 				},
 				onUpdate: (self) => {
 					// Displace the faintbg text
-					const yDisplacement = animateFaintSvg({
-						progress: self.progress,
-						parentElement: contentWrapper,
-						svgViewportHeightRatio: 0.15, //Due to svg height's relationship with its container. Check the work section equivalent for a detailed explanation
-						windowWidth: windowInnerWidth,
-					});
+					// const yDisplacement = animateFaintSvg({
+					// 	progress: self.progress,
+					// 	parentElement: contentWrapper,
+					// 	svgViewportHeightRatio: 0.15, //Due to svg height's relationship with its container. Check the work section equivalent for a detailed explanation
+					// 	windowWidth: windowInnerWidth,
+					// });
 
-					faintBgTitle.style.bottom = yDisplacement + "px";
+					// faintBgTitle.style.bottom = yDisplacement + "px";
 
 					if (radialGradient) {
 						radialGradient.style.opacity = self.progress.toString();
@@ -158,10 +158,10 @@ class SkillsSectionAnimations {
 		});
 
 		// EXECUTE TIMELINE ACTIONS
-		executeTimelineActions({
-			tl,
-			tlActions: timelineActions,
-		});
+		// executeTimelineActions({
+		// 	tl,
+		// 	tlActions: timelineActions,
+		// });
 
 		return tl;
 	}
@@ -205,14 +205,14 @@ class SkillsSectionAnimations {
 				},
 				onUpdate: (self) => {
 					// Displace the faintbg text
-					const yDisplacement = animateFaintSvg({
-						progress: self.progress,
-						parentElement: contentWrapper,
-						svgViewportHeightRatio: 0.15, //Due to svg height. Check the work section equivalent for a detailed explanation
-						windowWidth: windowInnerWidth,
-					});
+					// const yDisplacement = animateFaintSvg({
+					// 	progress: self.progress,
+					// 	parentElement: contentWrapper,
+					// 	svgViewportHeightRatio: 0.15, //Due to svg height. Check the work section equivalent for a detailed explanation
+					// 	windowWidth: windowInnerWidth,
+					// });
 
-					faintBgTitle.style.bottom = yDisplacement + "px";
+					// faintBgTitle.style.bottom = yDisplacement + "px";
 
 					if (radialGradient) {
 						radialGradient.style.opacity = self.progress.toString();
@@ -228,10 +228,10 @@ class SkillsSectionAnimations {
 		});
 
 		// EXECUTE TIMELINE ACTIONS
-		executeTimelineActions({
-			tl,
-			tlActions: timelineActions,
-		});
+		// executeTimelineActions({
+		// 	tl,
+		// 	tlActions: timelineActions,
+		// });
 
 		return tl;
 	}

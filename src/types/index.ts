@@ -1,5 +1,5 @@
 import { StaticImageData } from "next/image";
-import TECH_STACKS from "@/constants/tech-stacks";
+// import TECH_STACKS from "@/constants/tech-stacks";
 
 type TRoles = "design" | "fe" | "be" | "teamlead";
 type TProjectType = "Web Application" | "Website" | "Learn from Tutorial" | "Experiment"|"Game"|"Portfolio"|"UI/UX Design"|"UI Interaction Design"
@@ -27,7 +27,7 @@ type TProject = {
 	sitelink: string;
 	githublink?: string;
 	roles: TRoles[];
-	tech: Array<keyof typeof TECH_STACKS>;
+	// tech: Array<keyof typeof TECH_STACKS>;
 	type: TProjectType;
 	bgColor?: string;
 	media: TMediaFile[];

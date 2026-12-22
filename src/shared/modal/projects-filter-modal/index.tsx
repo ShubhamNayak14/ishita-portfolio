@@ -1,6 +1,6 @@
 import  ModalWrapper  from "@/shared/modal/modal-wrapper";
 import { TFilterBy } from "@/types";
-import ProjectsFilter from "./projects-filter";
+// import ProjectsFilter from "./projects-filter";
 
 export default function ProjectsFilterModal({
 	isOpen,
@@ -21,14 +21,9 @@ export default function ProjectsFilterModal({
 }) {
 	return (
 		<ModalWrapper show={isOpen}>
-			<ProjectsFilter
-				onFilterProjects={onFilterProjects}
-				onCloseFilter={onCloseFilter}
-				filterKey={filterKey}
-				filterList={filterList}
-				filterBy={filterBy}
-				onSelectFilterBy={onSelectFilterBy}
-			/>
+			<h1></h1>
+
+
 		</ModalWrapper>
 	);
 }

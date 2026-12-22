@@ -1,6 +1,6 @@
 import styles from "./styles.module.scss";
 import ModalWrapper from "@/shared/modal/modal-wrapper";
-import SingleProject from "@/components/SingleProject";
+// import SingleProject from "@/components/SingleProject";
 // import Noise from "@/shared/noise";
 
 import { Ref } from "react";
@@ -25,12 +25,12 @@ export default function ProjectModal({
 		<ModalWrapper show={isOpen} modalRef={modalRef}>
 			<div className={styles.wrapper}>
 				<div className={styles.content}>
-					<SingleProject
+					{/* <SingleProject
 						currProjectId={selectedProjectId}
 						onClose={onDeselectProject}
 						modalImgRef={modalImgRef}
 						onGoToProject={onGoToProject}
-					/>
+					/> */}
 				</div>
 				{/* <div className={styles.gradient}></div> */}
 				{/* <Noise /> */}

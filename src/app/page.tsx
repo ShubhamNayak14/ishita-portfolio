@@ -10,7 +10,6 @@ import ContactCard from "@/components/ContactCard";
 import LogoMarquee from "@/components/ui/LogoMarquee";
 import SkiperUIComponent from "@/components/SkiperUIComponent";
 import ProfileCard from "@/components/ProfileCard";
-import HomeClient from "./HomeClient";
 import WorkShowcase from "@/components/WorkShowcase";
 import ScrollText from "@/components/ScrollText";
 import ScrollTxt from "@/components/ScrollTxt";

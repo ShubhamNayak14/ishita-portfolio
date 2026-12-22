@@ -51,7 +51,7 @@ import * as React from "react";
 import { useEffect, useState, Ref } from "react";
 import styles from "./styles.module.scss";
 import { createPortal } from "react-dom";
-import { allowAppScroll, preventAppScroll } from "@/utils";
+// import { allowAppScroll, preventAppScroll } from "@/utils";
 
 export default function Modal({
   children,
@@ -70,9 +70,9 @@ export default function Modal({
 
   useEffect(() => {
     if (show) {
-      preventAppScroll();
+      // preventAppScroll();
     } else {
-      allowAppScroll();
+      // allowAppScroll();
     }
   }, [show]);
 

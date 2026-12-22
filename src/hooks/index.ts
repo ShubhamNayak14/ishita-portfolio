@@ -3,7 +3,7 @@
 //---------------------------
 import useWindowSize from "./useWindowSize";
 import useSetBannerHeight from "./useSetBannerHeight";
-import useTrapFocus from "./useTrapFocus";
+// import useTrapFocus from "./useTrapFocus";
 import useIsomorphicLayoutEffect from "./useIsomorphicLayoutEffect";
 import useSmoothScroll from "./useSmoothScroll";
 import usePrevious from "./usePrevious";
@@ -34,7 +34,7 @@ export {
 	useWindowSize,
 	useSetBannerHeight,
 	useIsomorphicLayoutEffect,
-	useTrapFocus,
+	// useTrapFocus,
 	useRegisterGsapScrollTrigger,
 	useSelectProjectAnimation,
 	useHomePageInit,
